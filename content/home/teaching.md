@@ -32,7 +32,7 @@ weight = 60
 
 ### 2026
 
-- **NeurIPS:** Two papers accepted: [Operadic Consistency: A Label-Free Signal for Compositional Reasoning Failures in LLMs](https://arxiv.org/abs/2606.13649) and *CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models*.
+- **NeurIPS:** Two papers accepted: [Operadic Consistency: A Label-Free Signal for Compositional Reasoning Failures in LLMs](https://arxiv.org/abs/2606.13649) and [CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models](https://openreview.net/forum?id=YEVrT8IA3J#discussion).
 
 - **EMNLP:** [From Token Probabilities to Semantic Constraints: Towards Declarative Probabilistic Evaluation of Language Models](https://arxiv.org/abs/2609.13520) was accepted.
 

@@ -29,7 +29,7 @@ subtitle = ""
 
   <div class="news-item">
     <time class="news-date" datetime="2026-09-24">Sep 2026</time>
-    <div class="news-copy">Two papers were accepted to <strong>NeurIPS 2026</strong>: <a href="https://arxiv.org/abs/2606.13649">Operadic Consistency</a> and <em>CoTs as Probabilistic Programs</em>.</div>
+    <div class="news-copy">Two papers were accepted to <strong>NeurIPS 2026</strong>: <a href="https://arxiv.org/abs/2606.13649">Operadic Consistency</a> and <a href="https://openreview.net/forum?id=YEVrT8IA3J#discussion">CoTs as Probabilistic Programs</a>.</div>
   </div>
 
   <div class="news-item">
