@@ -18,7 +18,7 @@ For earlier work and a complete list, see my [Google Scholar profile](https://sc
   <div class="pub-title"><a href="https://arxiv.org/abs/2610.31709"><strong>Mining the Design Space of Multi-Agent Workflows</strong></a></div>
   <div class="pub-authors">Xavier Cadet, Junyan Cheng, Peter Chin, and <strong>Kyle Richardson</strong></div>
   <div class="pub-meta"><span class="pub-venue">arXiv preprint 2026</span></div>
-  <div class="pub-links"><a class="pub-link" href="https://junyan.ch/apex-paper/"><i class="fas fa-globe" aria-hidden="true"></i> Website</a></div>
+  <div class="pub-links"><a class="pub-link" href="https://junyan.ch/apex-paper/"><i class="fas fa-globe" aria-hidden="true"></i> Website</a><a class="pub-link" href="https://github.com/xcadet/apex"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
 </div>
 
 <div class="pub-entry">
