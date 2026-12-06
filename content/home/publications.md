@@ -25,6 +25,9 @@ For earlier work and a complete list, see my [Google Scholar profile](https://sc
   <div class="pub-title"><a href="https://openreview.net/forum?id=YEVrT8IA3J#discussion"><strong>CoTs as Probabilistic Programs: A Programmatic View of Thinking Step-by-Step in Language Models</strong></a></div>
   <div class="pub-authors"><strong>Kyle Richardson</strong>, Yu Feng, Poorva Garg, Junyan Cheng, Guy Van den Broeck, and Dan Roth</div>
   <div class="pub-meta"><span class="pub-venue">NeurIPS 2026</span></div>
+  <div class="pub-links">
+    <a class="pub-link" href="https://github.com/TuLLI-AI/Copper"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+  </div>
 </div>
 
 <div class="pub-entry">
