@@ -20,6 +20,7 @@ weight = 60
 
 ## Selected Talks
 
+- [(Tractable) Language Model Programming](https://www.krichardson.me/files/pl_talk.pdf) — Forthcoming talk to the Tübingen Center for Programming Languages
 - [Tractable Language Model Programming: Themes and Prospects](https://www.krichardson.me/files/tpm.pdf) — Probabilistic programming techniques for LLMs
 - [Analytica: Soft Propositional Reasoning for Robust and Scalable LLM-Driven Analysis](https://www.krichardson.me/files/analytica_slides.pdf) —
   Probabilistic models for LLM research agents
