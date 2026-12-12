@@ -27,6 +27,7 @@ For earlier work and a complete list, see my [Google Scholar profile](https://sc
   <div class="pub-meta"><span class="pub-venue">NeurIPS 2026</span></div>
   <div class="pub-links">
     <a class="pub-link" href="https://github.com/TuLLI-AI/Copper"><i class="fab fa-github" aria-hidden="true"></i> Code</a>
+    <a class="pub-link" href="https://www.krichardson.me/files/copper_neurips_A0.pdf"><i class="fas fa-image" aria-hidden="true"></i> Poster</a>
   </div>
 </div>
 
